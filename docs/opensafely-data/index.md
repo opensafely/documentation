@@ -57,7 +57,7 @@ The patient pseudo identifier **persists across multiple registration periods at
 
 #### Figure 1. Flowchart summarising which patients and GP data are available to Users
 
-![Flowchart patients and GP data to OS users.](images/flowchart_users_GP_data.png)
+![Flowchart patients and GP data to OS users.](../images/flowchart_users_GP_data.png)
 
 In essence, the data available to Users includes: all patients currently registered at live and activated TPP practices; all patients previously deregistered from live TPP practices (e.g. patients who have died, patients who have moved to a non-TPP practice, and patients who have emigrated abroad); and all (unregistered) patients whose data is currently under controllership of a live TPP practice following a practice merger. 
 
