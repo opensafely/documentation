@@ -8,19 +8,27 @@ In England, the vast majority of General Practices (GPs) use GP IT Systems suppl
 
 The NHS England OpenSAFELY Analytics Service (“the Service”) creates a safe way to analyse GP data securely held by these two GPSSs for the purposes of research and service evaluation. 
 
-The OpenSAFELY-TPP database is built within the secure GP data environment managed by TPP. It is a modified copy of the raw GP data that is created for use by the Service. To meet data minimisation principles and mitigate disclosure risk, the data that is included in OpenSAFELY-TPP and available to Users differs from the raw GP data in the following ways:* certain identifying data is removed, pseudonymised, or coarsened;
+The OpenSAFELY-TPP database is built within the secure GP data environment managed by TPP. It is a modified copy of the raw GP data that is created for use by the Service. To meet data minimisation principles and mitigate disclosure risk, the data that is included in OpenSAFELY-TPP and available to Users differs from the raw GP data in the following ways:
+* certain identifying data is removed, pseudonymised, or coarsened;
 
 * all free text data is removed;
 
 * a small set of coded events relating to special category data, for example assisted fertility and pregnancy termination, are removed (see the [Data Protection Impact Assessment (DPIA) for the OpenSAFELY Service](https://digital.nhs.uk/data-and-information/information-governance/templates/opensafely-dpia-templates) for more details);
 
-* only data items that have been deemed useful for research purposes is available.Additionally, some patient data are unavailable due to:* patients who have opted-out of data sharing (through the type 1 opt-out) is unavailable;
+* only data items that have been deemed useful for research purposes is available.
+
+Additionally, some patient data are unavailable due to:
+* patients who have opted-out of data sharing (through the type 1 opt-out) is unavailable;
 
 * practices that have not “activated” (that is, who have not acknowledged their legal obligation to share data with the Service) is unavailable;
 
 * practices that have closed (but some data from closed practices is available);
 
-* a historic cut-off (patient registrations ending prior to 1 January 2009).The data that is made available to Users, and how this may change over time, relates to data controllership and the activation status of practices. These concepts are introduced below. This page describes the data currently available in OpenSAFELY-TPP under the current legal basis. If you have further questions not covered in this document, please contact us. 
+* a historic cut-off (patient registrations ending prior to 1 January 2009).
+
+The data that is made available to Users, and how this may change over time, relates to data controllership and the activation status of practices. These concepts are introduced below. 
+
+This page describes the data currently available in OpenSAFELY-TPP under the current legal basis. If you have further questions not covered in this document, please contact us. 
 
 ### Data controllership 
 
