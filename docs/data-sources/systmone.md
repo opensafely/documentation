@@ -119,6 +119,7 @@ For those with access to the OpenSAFELY database, the latest database build time
 
 ## OpenSAFELY-TPP database coverage and metadata
 
+- [What patient data is made available in OpenSAFELY-TPP?](https://docs.opensafely.org/opensafely-data/)
 - [Most recent coverage of records in SystmOne and external datasets](https://reports.opensafely.org/reports/opensafely-tpp-database-builds/)
 - [Historical coverage of records in SystmOne and external datasets](https://reports.opensafely.org/reports/opensafely-tpp-database-history/)
 - [OpenSAFELY-TPP database schema](https://reports.opensafely.org/reports/opensafely-tpp-database-schema/)
