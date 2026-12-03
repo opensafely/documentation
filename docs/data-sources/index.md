@@ -15,7 +15,7 @@
 - [Airmid (PROMPT)](../ehrql/reference/schemas/tpp.md#open_prompt)
 - [Covid-19 test results](./sgsscovid.md)
 - [Covid-19 therapeutics](./therapeutics.md)
-- [HealthCareWorker](/ehrql/reference/schemas/tpp/#occupation_on_covid_vaccine_record)
+- [HealthCareWorker](../ehrql/reference/schemas/tpp.md#occupation_on_covid_vaccine_record)
 - [High Cost Drugs](./hcd.md)
 - [In-hospital deaths (Covid-19 only)](./cpns.md)
 - [Intensive care admissions (Covid-19 only)](./icnarc.md)
