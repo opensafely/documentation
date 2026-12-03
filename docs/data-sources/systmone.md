@@ -5,7 +5,7 @@
 It captures symptoms, investigations, test results, diagnoses, prescriptions, demographic and social characteristics, etc. Essentially this is everything about a patient that is electronically recorded or accessed by GPs.
 
 !!! note "What patient data is made available in OpenSAFELY-TPP?"
-    A very detailed description of the patient data available on the [OpenSAFELY Data page](opensafely-data/index.md). 
+    A very detailed description of the patient data available on the [OpenSAFELY Data page](./opensafely-data/index.md). 
 
 ## The OpenSAFELY-TPP database
 
@@ -119,7 +119,7 @@ For those with access to the OpenSAFELY database, the latest database build time
 
 ## OpenSAFELY-TPP database coverage and metadata
 
-- [What patient data is made available in OpenSAFELY-TPP?](https://docs.opensafely.org/opensafely-data/)
+- [What patient data is made available in OpenSAFELY-TPP?](./opensafely-data/index.md)
 - [Most recent coverage of records in SystmOne and external datasets](https://reports.opensafely.org/reports/opensafely-tpp-database-builds/)
 - [Historical coverage of records in SystmOne and external datasets](https://reports.opensafely.org/reports/opensafely-tpp-database-history/)
 - [OpenSAFELY-TPP database schema](https://reports.opensafely.org/reports/opensafely-tpp-database-schema/)
