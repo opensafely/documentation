@@ -8,7 +8,7 @@ This section provides advice on improving the performance of your scripted actio
 
 ## ehrQL tips
 
-Before you get to your scripted actions, you can try the following tips for ehrQL. 
+Before you get to your scripted actions, you can try the following tips for ehrQL.
 
 * Carry out initial testing on a small sample population (e.g. short time period). This allows you to check your variables are working as expected in the real data without a large load on the server.
 * If you're developing complex new variables create a separate dataset definition and test script rather than embedding in the main file.
