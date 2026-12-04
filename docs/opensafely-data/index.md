@@ -18,9 +18,9 @@ The OpenSAFELY-TPP database is built within the secure GP data environment manag
 * only data items that have been deemed useful for research purposes is available.
 
 Additionally, some patient data are unavailable due to:
-* patients who have opted-out of data sharing (through the type 1 opt-out) is unavailable;
+* patients who have opted-out of data sharing (through the type 1 opt-out);
 
-* practices that have not “activated” (that is, who have not acknowledged their legal obligation to share data with the Service) is unavailable;
+* practices that have not “activated” (that is, who have not acknowledged their legal obligation to share data with the Service);
 
 * practices that have closed (but some data from closed practices is available);
 
