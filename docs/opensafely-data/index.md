@@ -9,6 +9,7 @@ In England, the vast majority of General Practices (GPs) use GP IT Systems suppl
 The NHS England OpenSAFELY Analytics Service (“the Service”) creates a safe way to analyse GP data securely held by these two GPSSs for the purposes of research and service evaluation. 
 
 The OpenSAFELY-TPP database is built within the secure GP data environment managed by TPP. It is a modified copy of the raw GP data that is created for use by the Service. To meet data minimisation principles and mitigate disclosure risk, the data that is included in OpenSAFELY-TPP and available to Users differs from the raw GP data in the following ways:
+
 * certain identifying data is removed, pseudonymised, or coarsened;
 
 * all free text data is removed;
@@ -18,6 +19,7 @@ The OpenSAFELY-TPP database is built within the secure GP data environment manag
 * only data items that have been deemed useful for research purposes is available.
 
 Additionally, some patient data are unavailable due to:
+
 * patients who have opted-out of data sharing (through the type 1 opt-out);
 
 * practices that have not “activated” (that is, who have not acknowledged their legal obligation to share data with the Service);
@@ -151,4 +153,4 @@ All non-GP patient level data ingested into OpenSAFELY-TPP, for example hospital
 
 ## How is this different to the data available to Users under the previous iteration of the OpenSAFELY Service?
 
-The key difference is that there were no activation-based practice rules in the previous Service; all data across all live practices in TPP, whether activated or non-activated, were available to Users (the type-1 opt-outs were still upheld). From February 2026, the OpenSAFELY Service **does not make available to Users patient activity occurring whilst a patient was registered with a non-activated practice, unless the patient subsequently registers with an activated practice**. This essentially treats non-activated practices as a separate, inaccessible database (similar to how OpenSAFELY-TPP and OpenSAFELY-Enlivio are separate databases). However, unlike the TPP/Enlivio separation, activated and non-activated practices are managed by the same GPSS, so if a patient moves from a non-activated to an activated practice, all information recorded during previous registration will be available under the new registration. This isn’t always possible if a patient moves from TPP to Enlivio(or vice versa), although [the GP2GP service](https://digital.nhs.uk/services/gp2gp) does capture much activity well.
+The key difference is that there were no activation-based practice rules in the previous Service; all data across all live practices in TPP, whether activated or non-activated, were available to Users (the type-1 opt-outs were still upheld). From February 2026, the OpenSAFELY Service **does not make available to Users patient activity occurring whilst a patient was registered with a non-activated practice, unless the patient subsequently registers with an activated practice**. This essentially treats non-activated practices as a separate, inaccessible database (similar to how OpenSAFELY-TPP and OpenSAFELY-Enlivio are separate databases). However, unlike the TPP/Enlivio separation, activated and non-activated practices are managed by the same GPSS, so if a patient moves from a non-activated to an activated practice, all information recorded during previous registration will be available under the new registration. This isn’t always possible if a patient moves from TPP to Enlivio (or vice versa), although [the GP2GP service](https://digital.nhs.uk/services/gp2gp) does capture much activity well.
