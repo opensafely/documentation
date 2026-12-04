@@ -4,7 +4,8 @@
 
 It captures symptoms, investigations, test results, diagnoses, prescriptions, demographic and social characteristics, etc. Essentially this is everything about a patient that is electronically recorded or accessed by GPs.
 
-Records for patients who have registered a [National Data Opt-out](https://docs.opensafely.org/national-data-opt-outs/) will be included or excluded according to the [project's approvals](https://www.opensafely.org/approved-projects/).
+!!! note "What patient data is made available in OpenSAFELY-TPP?"
+    A very detailed description of the patient data is available on the [OpenSAFELY Data page](../opensafely-data/index.md).
 
 ## The OpenSAFELY-TPP database
 
@@ -12,7 +13,7 @@ The SystmOne database contains various tables for events, medications, registrat
 
 Clinical and consultation events are coded in SystmOne using an augmented version of CTV3 Read codes, and also available using SNOMED CT codes. These are available in the OpenSAFELY-TPP database in the `CodedEvent` table. Each row is made up of a patient identifier, an event code, an event date, and an additional interaction identifier linking the event to a specific patient&ndash;service interaction, such as a GP consultation, getting bloods, receiving test results, updating contact details, and so on (perhaps confusingly, this is called the "consultation" identifier). There may also be an additional numeric value stored, for instance if the code relates to a physiological measurement.
 
-Medications are coded using DM+D codes, and are available in the `MedicationIssue` table which is structured similarly to `CodedEvent`.
+Medications are coded using dm+d codes, and are available in the `MedicationIssue` table which is structured similarly to `CodedEvent`.
 
 The `Vaccination` table contains information on administered vaccinations, identified using either the target disease (e.g., influenza), or the vaccine product (e.g., Optaflu).
 
@@ -111,15 +112,6 @@ When TPP receive data from external data sources (eg ONS), the tables are comple
 ## OpenSAFELY-TPP database builds
 
 The OpenSAFELY-TPP database is typically built every four weeks.
-In essence, this involves refreshing the database records so that the following groups are available for analysis:
-
-1. All patients currently registered[^1] at a TPP practice
-2. All patients registered at any time from 2009-01-01 onwards, but having since de-registered
-3. All patients registered at any time from 2009-01-01 onwards, but having since died.
-
-These three groups constitute the patient population available for analysis within the OpenSAFELY-TPP database.
-Note that any primary care events occurring in de-registered patients after the de-registration date will not be available in the TPP patient record, though any events recorded in external linked datasets (such as hospitals admissions or deaths) will be visible.
-
 Every time the database is re-built there will differences, either due to new registrations or changes to patient records that include/exclude them from the study cohort.
 Old database builds cannot be recovered, and due to the differences between successive database builds, old study populations are unlikely to be re-extracted exactly as before.
 
@@ -127,6 +119,7 @@ For those with access to the OpenSAFELY database, the latest database build time
 
 ## OpenSAFELY-TPP database coverage and metadata
 
+- [What patient data is made available in OpenSAFELY-TPP?](../opensafely-data/index.md)
 - [Most recent coverage of records in SystmOne and external datasets](https://reports.opensafely.org/reports/opensafely-tpp-database-builds/)
 - [Historical coverage of records in SystmOne and external datasets](https://reports.opensafely.org/reports/opensafely-tpp-database-history/)
 - [OpenSAFELY-TPP database schema](https://reports.opensafely.org/reports/opensafely-tpp-database-schema/)
