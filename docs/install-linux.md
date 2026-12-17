@@ -54,7 +54,7 @@ pipx install opensafely
     You may do this via a command of the form:
 
     ```
-    pipx install opensafely --python ~/.pyenv/shims/python3.10
+    pipx install opensafely --python ~/.pyenv/shims/python3.11
     ```
 
     The actual Python version might vary.
