@@ -1,5 +1,23 @@
 The [jobs site](https://jobs.opensafely.org/) is where you can run your code on the server against real data and view outputs that have been reviewed, approved and released from the server by our team of output checkers.
 
+## Signing up and logging in
+
+Use the Login page **even if this is your first time using the Jobs site**. A GitHub account is the only account you need to create. If you need one, follow the tutorial to [create a GitHub account](getting-started/tutorial/create-a-github-account/index.md).
+
+1. Go to the [Jobs site login page](https://jobs.opensafely.org/login/).
+2. Click **Sign in with GitHub**.
+3. If GitHub asks you to sign in, use the GitHub account you used for the OpenSAFELY tutorial
+
+    ![GitHub sign-in page for OpenSAFELY Jobs](./images/job-server-github-login.png)
+
+4. The first time you log in, GitHub asks you to authorise OpenSAFELY Jobs. Review and accept the requested permissions.
+
+    ![GitHub permissions page for OpenSAFELY Jobs with the Authorize opensafely button](./images/job-server-auth.png)
+
+5. GitHub takes you back to the Jobs site, where you will now be logged in.
+
+The Bennett team needs to grant you access to your project before you can run jobs or view released outputs. If you’re waiting for access, ask your co-pilot to check your [project permissions](#permissions).
+
 ## Jobs site structure
 
 The jobs site is centred around **Projects**. When an application to run a study in OpenSAFELY is [approved by the data controller](https://www.opensafely.org/onboarding-new-users/), a _Project_ is automatically created. You can see a [list of approved projects, and the organisation they belong to](https://www.opensafely.org/approved-projects/).
