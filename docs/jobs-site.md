@@ -8,11 +8,11 @@ Use the Login page **even if this is your first time using the Jobs site**. A Gi
 2. Click **Sign in with GitHub**.
 3. If GitHub asks you to sign in, use the GitHub account you used for the OpenSAFELY tutorial
 
-    ![GitHub sign-in page for OpenSAFELY Jobs](./images/job-server-github-login.png)
+    ![GitHub sign-in page for OpenSAFELY Jobs](./images/job-server-github-login.png){ .on-glb width="220" }
 
 4. The first time you log in, GitHub asks you to authorise OpenSAFELY Jobs. Review and accept the requested permissions.
 
-    ![GitHub permissions page for OpenSAFELY Jobs with the Authorize opensafely button](./images/job-server-auth.png)
+    ![GitHub permissions page for OpenSAFELY Jobs with the Authorize opensafely button](./images/job-server-auth.png){ .on-glb width="220" }
 
 5. GitHub takes you back to the Jobs site, where you will now be logged in.
 
