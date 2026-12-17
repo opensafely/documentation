@@ -89,6 +89,25 @@ body {
   text-decoration: none;
 }
 
+.md-typeset a.glightbox {
+  display: inline-block;
+  max-width: 100%;
+  border: 1px solid var(--colorLightGrey);
+  border-radius: 0.25rem;
+  cursor: zoom-in;
+}
+
+.md-typeset a.glightbox img {
+  display: block;
+  border-radius: inherit;
+}
+
+.md-typeset a.glightbox:is(:hover, :focus-visible) {
+  border-color: var(--colorLink);
+  outline: 2px solid var(--colorLink);
+  outline-offset: 2px;
+}
+
 .md-content {
   margin-bottom: 2rem;
 }
