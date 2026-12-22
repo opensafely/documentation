@@ -168,6 +168,8 @@ copyright: © University of Oxford for the Bennett Institute for Applied Data Sc
 plugins:
   - search
   - macros
+  - glightbox:
+      manual: true
   - multirepo:
       cleanup: !ENV [MKDOCS_MULTIREPO_CLEANUP, false]
       temp_dir: imported_docs

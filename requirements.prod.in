@@ -5,6 +5,7 @@
 
 click==8.2.1 # See https://github.com/mkdocs/mkdocs/issues/4032
 mkdocs
+mkdocs-glightbox
 mkdocs-macros-plugin
 mkdocs-material
 mkdocs-multirepo-plugin
