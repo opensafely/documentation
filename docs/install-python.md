@@ -4,7 +4,7 @@
 For security, consistency, and readability, OpenSAFELY provides an API built in [**Python**](https://www.python.org/) for using the platform.
 This API includes script-based functions for specifying the patients and variables that make up a study dataset (using [ehrQL](ehrql/index.md)),
 and command line functions for importing codelists, generating dummy data, and testing that the study definition can be run successfully on the server.
-**Python version 3.10-3.13** must be installed on your machine to perform these tasks.
+**Python version 3.11-3.15** must be installed on your machine to perform these tasks.
 
 Many functions are provided in a Python module called `opensafely` which will also need to be installed &mdash; see the [`opensafely` CLI section](opensafely-cli.md) for more details.
 
@@ -76,14 +76,14 @@ Use pyenv to install Python:
 !!! note "This command might take a while to run depending on the speed of your computer."
 
 ```bash
-pyenv install 3.10:latest
+pyenv install 3.11:latest
 ```
 
-Look for the line `Installing Python-3.10.n...` (where `n` is a number).
-This is the full version it has installed for you, eg `3.10.1`.
+Look for the line `Installing Python-3.11.n...` (where `n` is a number).
+This is the full version it has installed for you, eg `3.11.1`.
 
-Then enable this version (eg `3.10.1`) in pyenv:
+Then enable this version (eg `3.11.1`) in pyenv:
 
 ```bash
-pyenv global system 3.10.1
+pyenv global system 3.11.1
 ```
